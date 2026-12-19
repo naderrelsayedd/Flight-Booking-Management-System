@@ -1,4 +1,4 @@
-# Makarem Flight Booking System
+# Flight Booking Management System
 
 A Java Swing desktop application for managing flight bookings. Customers can browse flights, make bookings, and review their bookings; agents and administrators can manage the flight list.
 

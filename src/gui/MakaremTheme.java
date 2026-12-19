@@ -13,7 +13,7 @@ import javax.imageio.ImageIO;
 
 public class MakaremTheme {
 
-    public static final String APP_NAME = "Makarem Flight Booking";
+    public static final String APP_NAME = "Flight Booking Management System";
     public static final String COMPANY_NAME = "makarem";
 
     // Brand palette (from company logo)
@@ -94,7 +94,7 @@ public class MakaremTheme {
             logoLabel.setForeground(PRIMARY_LIGHT);
         }
 
-        JLabel subtitle = new JLabel("Flight Booking Management System");
+        JLabel subtitle = new JLabel("Makarem Flight Booking");
         subtitle.setFont(FONT_SUBTITLE);
         subtitle.setForeground(TEXT_MUTED);
         subtitle.setHorizontalAlignment(SwingConstants.CENTER);
