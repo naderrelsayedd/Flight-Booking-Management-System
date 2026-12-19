@@ -1,0 +1,8 @@
+Place your company logo image in this folder with the name:
+
+    makarem_logo.png
+
+Recommended: PNG with transparent or black background (same as your brand logo).
+
+The application will load it automatically on all screens.
+If the file is missing, the app shows the text "makarem" in brand blue instead.

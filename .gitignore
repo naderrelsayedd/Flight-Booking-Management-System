@@ -1,0 +1,28 @@
+# Java build output
+/bin/
+/out/
+*.class
+
+# Local application records may contain passwords and passport details
+/data/
+
+# IDE metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+*.eml
+.classpath
+.project
+
+# Flutter/Dart generated files
+/test_app/.dart_tool/
+/test_app/build/
+/test_app/coverage/
+/test_app/android/local.properties
+/test_app/ios/Flutter/Generated.xcconfig
+/test_app/ios/Flutter/flutter_export_environment.sh
+/test_app/ios/Flutter/ephemeral/
+/test_app/macos/Flutter/ephemeral/
+/test_app/linux/flutter/ephemeral/
+/test_app/windows/flutter/ephemeral/
